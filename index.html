@@ -33,6 +33,7 @@
       </div>
       <nav class="nav">
         <button class="nav-item active" data-page="home"><i>⌂</i> الرئيسية</button>
+        <button class="nav-item" data-page="clubs"><i>⚽</i> اختيار النادي</button>
         <button class="nav-item" data-page="squad"><i>♟</i> الفريق والتشكيلة</button>
         <button class="nav-item" data-page="transfers"><i>⇄</i> سوق الانتقالات</button>
         <button class="nav-item" data-page="academy"><i>✦</i> الأكاديمية</button>
@@ -83,6 +84,15 @@
           <div class="news-item"><span class="news-icon green">✦</span><div><b>موهبة جديدة تلفت الأنظار</b><small>كشاف النادي يوصي بمتابعة لاعب شاب في الأكاديمية.</small></div><time>09:30</time></div>
           <div class="news-item"><span class="news-icon gold">⇄</span><div><b>السوق مفتوح</b><small>يمكنك الآن التفاوض مع لاعبين جدد لتدعيم الفريق.</small></div><time>أمس</time></div>
         </div>
+      </section>
+
+
+      <section id="page-clubs" class="page">
+        <div class="section-heading"><div><span class="eyebrow">ابدأ مسيرتك من أي مكان</span><h2>اختيار النادي والدوري</h2><p class="muted">اختر الدوري ثم النادي الذي تريد إدارته. الميزانيات المعروضة تقديرية وليست بيانات مالية رسمية.</p></div></div>
+        <div class="database-notice"><b>قاعدة بيانات موسعة – المرحلة الأولى</b><span>يتضمن هذا الإصدار فهرسًا أوليًا لأندية معروفة. قوائم جميع الدرجات والفرق واللاعبين والرواتب تحتاج استيراد ملفات بيانات موثقة وتحديثها دوريًا.</span></div>
+        <div class="filter-row"><select id="leagueFilter" aria-label="اختر الدوري"><option value="all">كل الدوريات</option></select><input id="clubSearch" placeholder="ابحث عن نادٍ أو دولة..." aria-label="ابحث عن نادٍ"></div>
+        <div class="club-grid" id="clubGrid"></div>
+        <div class="panel data-integrity"><b>حول دقة البيانات</b><p>القيمة السوقية تقديرية وتتغير باستمرار. رواتب اللاعبين وميزانيات الأندية ليست منشورة بالكامل؛ لن نعرض أرقامًا تقديرية على أنها مؤكدة. بيانات اللاعبين الحقيقية ستظهر عند تحميل ملف التشكيلات الموثق للموسم المختار.</p></div>
       </section>
 
       <section id="page-squad" class="page">
