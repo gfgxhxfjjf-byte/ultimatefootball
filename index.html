@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a18">
+  <title>ULTIMATE FOOTBALL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="rotate-screen" id="rotateScreen">
+    <div class="rotate-card">
+      <div class="rotate-icon">↻</div>
+      <span class="eyebrow">ULTIMATE FOOTBALL</span>
+      <h1>أدر هاتفك للوضع الأفقي</h1>
+      <p>تم تصميم اللعبة لتعمل بالشاشة العريضة حتى تظهر التشكيلات والمباريات بأفضل شكل.</p>
+      <button class="primary-btn" id="landscapeBtn">تفعيل ملء الشاشة والوضع الأفقي</button>
+      <small>إذا لم يتغير الاتجاه تلقائيًا، أوقف قفل تدوير الشاشة ثم أدر هاتفك.</small>
+    </div>
+  </div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">UF</div>
+        <div><strong>ULTIMATE</strong><span>FOOTBALL</span></div>
+      </div>
+      <div class="club-mini">
+        <div class="crest">★</div>
+        <div><b id="clubNameSide">نادي العاصمة</b><small>الموسم 2026 / 27</small></div>
+      </div>
+      <nav class="nav">
+        <button class="nav-item active" data-page="home"><i>⌂</i> الرئيسية</button>
+        <button class="nav-item" data-page="squad"><i>♟</i> الفريق والتشكيلة</button>
+        <button class="nav-item" data-page="transfers"><i>⇄</i> سوق الانتقالات</button>
+        <button class="nav-item" data-page="academy"><i>✦</i> الأكاديمية</button>
+        <button class="nav-item" data-page="fixtures"><i>▦</i> المباريات</button>
+        <button class="nav-item" data-page="career"><i>◉</i> المسيرة</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="online-dot"></span> حفظ تلقائي مفعّل <small>نسخة تجريبية قابلة للتطوير</small></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><span class="eyebrow">لوحة إدارة النادي</span><h1 id="pageTitle">الرئيسية</h1></div>
+        <div class="top-actions">
+          <div class="season-pill">2026 / 2027</div>
+          <div class="manager"><div class="avatar">م</div><div><b>المدير الفني</b><small>المستوى 1</small></div></div>
+        </div>
+      </header>
+
+      <section id="page-home" class="page active">
+        <div class="hero">
+          <div class="hero-copy"><span class="tag">موسم جديد • تحدٍ جديد</span><h2>اصنع تاريخ<br><em>ناديك.</em></h2>
+            <p>كل قرار تتخذه يصنع فارقًا. أدر فريقك، طوّر المواهب، ونافس على القمة.</p>
+            <button class="primary-btn" data-go="squad">إدارة الفريق <b>←</b></button>
+          </div>
+          <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="football">⚽</div><div class="hero-stamp">THE<br>GAME<br>IS YOURS</div></div>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><span>رصيد النادي</span><strong id="moneyStat">€12.5M</strong><small class="positive">ميزانية الانتقالات</small></article>
+          <article class="stat-card"><span>قيمة الفريق</span><strong id="valueStat">€28.4M</strong><small>القيمة السوقية الحالية</small></article>
+          <article class="stat-card"><span>ترتيب الدوري</span><strong>4<sup>th</sup></strong><small class="positive">+ مركزين هذا الموسم</small></article>
+          <article class="stat-card"><span>معنويات الفريق</span><strong>82%</strong><div class="meter"><i style="width:82%"></i></div></article>
+        </div>
+        <div class="content-grid">
+          <article class="panel next-match">
+            <div class="panel-head"><div><span class="eyebrow">المواجهة القادمة</span><h3>اختبار صعب خارج الديار</h3></div><span class="live-label">الجولة 12</span></div>
+            <div class="match-line"><div class="team"><div class="team-badge home-badge">NC</div><b>نادي العاصمة</b></div><div class="match-time"><strong>VS</strong><small>غدًا • 20:00</small></div><div class="team"><div class="team-badge away-badge">RF</div><b>رويال FC</b></div></div>
+            <div class="match-footer"><span>ملعب رويال أرينا</span><button class="text-btn" data-go="fixtures">عرض جدول المباريات ←</button></div>
+          </article>
+          <article class="panel objective">
+            <div class="panel-head"><div><span class="eyebrow">هدف الإدارة</span><h3>إنهاء الموسم ضمن الأربعة</h3></div><span class="target-icon">◎</span></div>
+            <div class="objective-progress"><strong>4<small> / 20</small></strong><span>نقاط التقدم في الهدف</span></div>
+            <div class="meter"><i style="width:58%"></i></div>
+            <p>حافظ على ثبات النتائج وادعم الفريق بصفقات ذكية.</p>
+          </article>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow">آخر المستجدات</span><h3>أخبار النادي</h3></div><span class="muted">اليوم</span></div>
+        <div class="news-list">
+          <div class="news-item"><span class="news-icon green">✦</span><div><b>موهبة جديدة تلفت الأنظار</b><small>كشاف النادي يوصي بمتابعة لاعب شاب في الأكاديمية.</small></div><time>09:30</time></div>
+          <div class="news-item"><span class="news-icon gold">⇄</span><div><b>السوق مفتوح</b><small>يمكنك الآن التفاوض مع لاعبين جدد لتدعيم الفريق.</small></div><time>أمس</time></div>
+        </div>
+      </section>
+
+      <section id="page-squad" class="page">
+        <div class="section-heading"><div><span class="eyebrow">الفريق الأول</span><h2>التشكيلة الأساسية</h2></div><button class="outline-btn" id="resetSquad">إعادة التشكيل</button></div>
+        <div class="squad-layout">
+          <div class="pitch"><div class="pitch-lines"></div><div class="formation-label">4 - 3 - 3</div>
+            <div class="player-dot p1"><b>91</b><span>مهاجم</span><small>عمر</small></div>
+            <div class="player-dot p2"><b>84</b><span>جناح</span><small>كريم</small></div>
+            <div class="player-dot p3"><b>82</b><span>جناح</span><small>آدم</small></div>
+            <div class="player-dot p4"><b>85</b><span>وسط</span><small>يوسف</small></div>
+            <div class="player-dot p5"><b>80</b><span>وسط</span><small>مالك</small></div>
+            <div class="player-dot p6"><b>83</b><span>وسط</span><small>زياد</small></div>
+            <div class="player-dot p7"><b>79</b><span>دفاع</span><small>حسن</small></div>
+            <div class="player-dot p8"><b>81</b><span>دفاع</span><small>رامي</small></div>
+            <div class="player-dot p9"><b>82</b><span>دفاع</span><small>فارس</small></div>
+            <div class="player-dot p10"><b>78</b><span>دفاع</span><small>سيف</small></div>
+            <div class="player-dot keeper"><b>86</b><span>حارس</span><small>مروان</small></div>
+          </div>
+          <div class="panel roster"><div class="panel-head"><div><span class="eyebrow">قائمة اللاعبين</span><h3>الفريق الأول</h3></div><span class="count">11 لاعبًا</span></div><div id="rosterList"></div></div>
+        </div>
+      </section>
+
+      <section id="page-transfers" class="page">
+        <div class="section-heading"><div><span class="eyebrow">استكشف المواهب</span><h2>سوق الانتقالات</h2></div><div class="budget-chip">الميزانية: <b id="transferBudget">€12.5M</b></div></div>
+        <div class="filter-row"><input id="playerSearch" placeholder="ابحث عن لاعب أو مركز..." aria-label="بحث عن لاعب"><select id="positionFilter"><option value="all">كل المراكز</option><option>مهاجم</option><option>وسط</option><option>دفاع</option><option>حارس</option></select></div>
+        <div class="market-grid" id="marketGrid"></div>
+      </section>
+
+      <section id="page-academy" class="page">
+        <div class="academy-hero"><div><span class="tag">المستقبل يبدأ هنا</span><h2>أكاديمية النادي</h2><p>اكتشف المواهب الشابة وامنحها فرصة الوصول للفريق الأول.</p></div><div class="academy-symbol">✦</div></div>
+        <div class="section-heading"><div><span class="eyebrow">كشافو النادي</span><h3>تقارير المواهب</h3></div><button class="primary-btn small" id="scoutBtn">إرسال كشاف</button></div>
+        <div class="academy-list" id="academyList"></div>
+      </section>
+
+      <section id="page-fixtures" class="page">
+        <div class="section-heading"><div><span class="eyebrow">المنافسات</span><h2>جدول المباريات</h2></div><span class="live-label">الدوري المحلي</span></div>
+        <div class="fixture-list" id="fixtureList"></div>
+      </section>
+
+      <section id="page-career" class="page">
+        <div class="career-tabs"><button class="career-tab active" data-career="coach">مهنة مدرب</button><button class="career-tab" data-career="player">مهنة لاعب</button></div>
+        <div id="coachCareer" class="career-panel"><div class="career-banner"><span class="eyebrow">مسيرتك الإدارية</span><h2>القرارات تصنع البطولات.</h2><p>قد فريقك، تعامل مع الإعلام، وحقق أهداف مجلس الإدارة.</p></div><div class="panel press"><span class="eyebrow">المؤتمر الصحفي القادم</span><h3>سؤال من الصحافة</h3><p id="pressQuestion">ما خطتك لمواجهة المنافس القادم؟</p><div class="answer-list"><button class="answer">سنلعب بشخصية قوية ونبحث عن الفوز.</button><button class="answer">نحترم المنافس وسنركز على نقاط قوتنا.</button><button class="answer">الأهم هو تنفيذ أفكارنا داخل الملعب.</button></div><small id="pressFeedback">اختر إجابتك ليتفاعل الإعلام مع تصريحاتك.</small></div></div>
+        <div id="playerCareer" class="career-panel hidden"><div class="player-career-card"><div class="player-avatar">⚽</div><div><span class="eyebrow">لاعب الأكاديمية</span><h2>مسيرتك تبدأ من هنا</h2><p>ابدأ كلاعب شاب، طوّر مستواك، واجذب اهتمام الأندية.</p><button class="primary-btn small" id="startPlayer">بدء مسيرة اللاعب</button></div></div><div class="stats-grid"><article class="stat-card"><span>التقييم الحالي</span><strong id="playerRating">62</strong></article><article class="stat-card"><span>الأهداف</span><strong id="playerGoals">0</strong></article><article class="stat-card"><span>المشاركات</span><strong id="playerApps">0</strong></article></div></div>
+      </section>
+
+      <footer>ULTIMATE FOOTBALL <span>•</span> إصدار تجريبي 1.0 <span>•</span> صُنع بشغف كرة القدم</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
